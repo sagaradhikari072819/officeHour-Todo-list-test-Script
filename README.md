@@ -1,0 +1,1 @@
+on office Hours, created a todo list with typescript. on HTML file, created h1, form, input, button, and ul. on ts file, created all necessary HTML elemints. worked with interface, array, functions, eventListners, render, appendChild etc. created list nad delete on ts. It is up and running application.
